@@ -1,4 +1,4 @@
-- repo: aur
+- repo: vaur
   srcname: elia
   binname: elia
   visiblename: elia
@@ -10,7 +10,7 @@
     - dominiquini@aur
   licenses:
     - Apache-2.0
-- repo: vaur
+- repo: aur
   srcname: elia
   binname: elia
   visiblename: elia
